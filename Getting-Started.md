@@ -7,6 +7,6 @@ There are a few simple steps to setting up Github Desktop. You can, of course, u
 - Sign into your account.
     * Be sure to give us your username so we can invite you to the repository.
 
-- On the starting menu, select 'Clone a Repository from the Internet.' Use the repository https://github.com/GitHubCenterCore/Geon.
+- On the starting menu, select 'Clone a Repository from the Internet.' Use the repository https://github.com/GitHubCenterCore/Geon or the stable mirror, https://github.com/genericrandom64/Geon.
 
 - Select 'Clone.'
